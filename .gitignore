@@ -205,3 +205,7 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+# scraped images and text
+sluzbenilist_images/*
+sluzbenilist_text/*
